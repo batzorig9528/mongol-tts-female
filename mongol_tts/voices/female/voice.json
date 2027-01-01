@@ -1,0 +1,13 @@
+{
+  "label": "Эмэгтэй",
+  "engine": "oron",
+  "adapter": "adapter.safetensors",
+  "refs": {
+    "narration": "narration"
+  },
+  "params": {
+    "steps": 64,
+    "speed": 0.97
+  },
+  "credit": "OronTTS (Battseren Badral), CC BY 4.0"
+}

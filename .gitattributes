@@ -1,0 +1,5 @@
+* text=auto
+*.safetensors binary
+*.wav binary
+mongol_tts/voices/**/*.txt text eol=lf
+mongol_tts/normalizer/vocab.txt -text
